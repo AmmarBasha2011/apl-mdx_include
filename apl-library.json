@@ -1,20 +1,20 @@
 {
-  "name": "mdx_include",
-  "package": "mdx-include",
-  "version": "1.0.0",
-  "title": "مكتبة mdx_include — مكتبة mdx_include للغة APL للغة APL",
-  "description": "مكتبة mdx_include للغة APL. كلمات عربية للغة APL تلف حزمة mdx_include.",
-  "entry": "mdx_include_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mdx-include"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mdx_include"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mdx_include"
+ "name": "mdx_include",
+ "package": "mdx-include",
+ "version": "1.0.0",
+ "title": "مكتبة mdx_include للغة APL",
+ "description": "مكتبة mdx_include للغة APL. كلمات عربية للغة APL تلف حزمة mdx_include.",
+ "entry": "mdx_include_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mdx-include"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mdx_include"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mdx_include"
 }
