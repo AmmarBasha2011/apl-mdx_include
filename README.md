@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة mdx_include للغة APL
 
 مكتبة mdx_include للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mdx_include`.
